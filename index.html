@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="Snake game">
+        <header class="game-header">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1>Snake</h1>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="status-row">
+          <p id="status">Use arrow keys or WASD to start.</p>
+          <button id="pause-button" type="button">Pause</button>
+        </div>
+
+        <div
+          id="board"
+          class="board"
+          role="grid"
+          aria-label="Snake board"
+          aria-describedby="status"
+        ></div>
+
+        <div class="controls" aria-label="On-screen controls">
+          <button type="button" data-direction="up" aria-label="Move up">Up</button>
+          <div class="controls-row">
+            <button type="button" data-direction="left" aria-label="Move left">Left</button>
+            <button type="button" data-direction="down" aria-label="Move down">Down</button>
+            <button type="button" data-direction="right" aria-label="Move right">Right</button>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="restart-button" type="button">Restart</button>
+        </div>
+
+        <p class="help">
+          Arrow keys or WASD to steer. Press Space or P to pause. Restart anytime.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="./src/snake-app.js"></script>
+  </body>
+</html>
